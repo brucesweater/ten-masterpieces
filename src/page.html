@@ -1,0 +1,68 @@
+<title>Ten Masterpieces</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..500;1,9..144,300..500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+{{CSS}}
+</style>
+
+<canvas id="gl" aria-label="Ten famous paintings rebuilt in 3D from points of light"></canvas>
+
+<div id="loader"><span class="ld-mark">TEN</span><span class="ld-line">hanging painting <b id="loadN">01</b> of 10</span></div>
+
+<div id="hud">
+  <header class="top">
+    <div class="mark"><span class="mark-t">TEN</span><span class="mark-s">ten paintings · five centuries · one room made of light</span></div>
+    <nav class="tools" aria-label="View">
+      <button id="bGallery" class="tb" type="button" hidden>← All ten</button>
+      <button id="bSound" class="tb" type="button" aria-pressed="true">Sound on</button>
+      <button id="bFilm" class="tb film" type="button"><i aria-hidden="true"></i>Play the film<small>1 min</small></button>
+    </nav>
+  </header>
+
+  <section class="label" id="label" aria-live="polite">
+    <p class="no"><span id="lNo">01</span><span class="of">of 10</span></p>
+    <h1 id="lTitle">Mona Lisa</h1>
+    <p class="by" id="lBy"></p>
+    <p class="meta" id="lMeta"></p>
+    <p class="eyebrow" id="lEyebrow" hidden></p>
+    <p class="blurb" id="lBlurb"></p>
+    <div class="scale" id="lScale"></div>
+    <button id="bEnter" class="enter" type="button">Step closer</button>
+  </section>
+
+  <div class="dock" id="dock">
+    <div class="row nav">
+      <button id="bPrev" class="arrow" type="button" aria-label="Previous painting">←</button>
+      <ol class="ticks" id="ticks"></ol>
+      <button id="bNext" class="arrow" type="button" aria-label="Next painting">→</button>
+    </div>
+    <div class="row tune">
+      <label class="relief" for="rRelief">Relief<input type="range" id="rRelief" min="0" max="2.4" step="0.01" value="1"></label>
+      <button id="bHold" class="hold" type="button">Hold to dissolve</button>
+    </div>
+    <p class="hint" id="hint"></p>
+  </div>
+</div>
+
+<div id="spots"></div>
+
+<div id="cine" hidden>
+  <div class="bar t"></div><div class="bar b"></div>
+  <div class="c-center" id="cCenter"></div>
+  <div class="c-card" id="cCard"><span class="c-no" id="cNo"></span><span class="c-title" id="cTitle"></span><span class="c-by" id="cBy"></span></div>
+  <div class="c-prog"><i id="cProg"></i></div>
+  <button id="cExit" type="button">Esc · leave the film</button>
+  <p class="c-pause">paused · press Space</p>
+</div>
+
+<section id="fallback" hidden>
+  <h1>Ten Masterpieces</h1>
+  <p id="fbNote"></p>
+  <div id="fbGrid"></div>
+</section>
+
+<script>
+{{IMG}}
+</script>
+<script>
+{{JS}}
+</script>
